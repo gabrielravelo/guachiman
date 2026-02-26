@@ -1,0 +1,7 @@
+{
+  "name": "guachiman",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
